@@ -1,4 +1,4 @@
-# Minecraft Server Links (26.4/26.4)
+# Minecraft Server Links (26.4/26.4.1-rc-1)
 
 [![AutoUpdater](https://github.com/EDToaster/MCVersions/actions/workflows/main.yml/badge.svg)](https://github.com/EDToaster/MCVersions/actions/workflows/main.yml)
 
@@ -6,6 +6,7 @@ Here are all of the available Minecraft server links, as well as the server mapp
 
 | Version | Release Type | Server | Server Mappings |
 |---|---|---|---|
+| 26.4.1-rc-1 | snapshot |  [Link](https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar)<br><details><summary>SHA1</summary>3421d558ac681505722d22bead7ce1d317265e54</details>  |  Missing  |
 | 26.4 | release |  [Link](https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar)<br><details><summary>SHA1</summary>61082a6d523bb729ae1e775a0c3c74bdee576c27</details>  |  Missing  |
 | 26.4-rc-2 | snapshot |  [Link](https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar)<br><details><summary>SHA1</summary>da315bf704ae877f94da7f535e7ce13fdc88fe05</details>  |  Missing  |
 | 26.4-rc-1 | snapshot |  [Link](https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar)<br><details><summary>SHA1</summary>5beed0a6d37bae91cc6553a71298a7c3db0af5e8</details>  |  Missing  |
